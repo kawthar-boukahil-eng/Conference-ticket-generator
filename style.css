@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+:root {
+  --neutral-0: hsl(0, 0%, 100%);
+  --neutral-300: hsl(252, 6%, 83%);
+  --neutral-500: hsl(245, 15%, 58%);
+  --neutral-700: hsl(245, 19%, 35%);
+  --neutral-900: hsl(248, 70%, 10%);
+
+  --orange-500: hsl(7, 88%, 67%);
+  --orange-700: hsl(7, 71%, 60%);
+
+  --gradient-text: linear-gradient(
+    to right,
+    hsl(7, 86%, 67%),
+    hsl(0, 0%, 100%)
+  );
+}
+
+h1 {
+  font-size: 6rem;
+}
+#hero {
+  background-image: url(assets/images/background-mobile.png);
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+#lines {
+  position: relative;
+  margin-top: 0;
+  width: 100%;
+  z-index: 1;
+}
+#one {
+  position: absolute;
+  top: -4rem;
+  left: 5rem;
+}
+#two {
+  position: absolute;
+  top: 4rem;
+  right: 0;
+}
+#three {
+  position: absolute;
+  bottom: 19rem;
+  right: 19rem;
+}
+#four {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+#logo {
+  position: absolute;
+  top: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+#title {
+  color: white;
+  position: absolute;
+  top: 9rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  text-align: center; /* centers the h1 text */
+}
+
+#title h1 {
+  font-size: 4rem;
+}
+#title p {
+  padding-top: 1.5rem;
+  font-size: 1.7rem;
+}
+#form {
+  position: absolute;
+  top: 23rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+
+  width: 32rem;
+  max-width: 90%;
+  padding: 2rem;
+}
+#avatar,
+#name,
+#adrs,
+#username,
+#btn {
+  width: 30rem;
+  font-family: "Inconsolata", monospace;
+  font-weight: 200; /* Medium */
+}
+input {
+  width: 100%;
+  margin-top: 0.5rem;
+  background-color: rgba(186, 186, 186, 0.2);
+  border: 2px solid white;
+  height: 2.5rem;
+  border-radius: 10px;
+  padding: 0.7rem;
+}
+#username {
+  left: 0;
+}
+
+#upload {
+  background-color: rgba(186, 186, 186, 0.2);
+  border: 2px dashed white;
+  height: 5rem;
+  width: 100%;
+  margin-top: 0.7rem;
+  border-radius: 10px;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+#upload img {
+  width: 24px;
+  height: 24px;
+}
+
+#upload p {
+  font-size: 1rem;
+  color: white;
+}
+#info {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: -1.5rem;
+  margin-left: -11.6rem;
+}
+#info p {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+}
+#bttn {
+  width: 100%;
+  text-align: center;
+}
+#btn {
+  width: 80%;
+  height: 2.2rem;
+  background-color: var(--orange-700);
+  border: none;
+  border-radius: 10px;
+  color: var(--neutral-900);
+  font-size: 1rem;
+  font-family: "Inconsolata", monospace;
+  font-weight: 800;
+  cursor: pointer;
+}
+#btn:hover {
+  background-color: var(--neutral-700);
+  color: white;
+}
+#ticket {
+  position: absolute;
+  top: 28rem;
+  left: 50%;
+  transform: translateX(-50%);
+}

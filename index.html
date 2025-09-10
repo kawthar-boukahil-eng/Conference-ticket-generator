@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Conference ticket generator</title>
+  </link>
+
+  <body>
+    <div id="hero">
+      <img id="lines" src="assets/images/pattern-lines.svg" />
+      <div id="logo">
+        <img src="assets/images/logo-full.svg" />
+      </div>
+      <div id="title">
+        <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+        <p>Secure your spot at next year's biggest coding conference.</p>
+      </div>
+      <div id="form">
+        
+       <div id="avatar">
+  <h2 class="titles">Upload Avatar</h2>
+
+  <!-- vrai input caché -->
+  <input type="file" id="avatarInput" accept="image/png, image/jpeg" required hidden>
+
+  <!-- ton bouton stylisé -->
+  <label for="avatarInput" id="upload">
+    <img src="assets/images/icon-upload.svg" alt="upload icon" />
+    <p>Drag and drop or click to upload</p>
+  </label>
+</div>
+          <div id="info">
+            <img src="assets/images/icon-info.svg">
+            <p> Upload your photo (JPG or PNG, max size: 500KB)</p>
+          </div>
+        
+        <div id="name">
+          <h2 class="titles">Full Name</h2>
+          <input type="text" required >
+        </div>
+        <div id="adrs">
+          <h2 class="titles">Email Address</h2>
+          <input type="text" placeholder="example@email.com" required>
+        </div>
+        <div id="username">
+          <h2 class="titles">GitHub Username</h2>
+          <input type="text" placeholder="@yourusername" required>
+
+        </div>
+        <div id="bttn">
+          <button id="btn">Generate My Ticket</button>
+        </div>
+      </div>
+      <div id="one">
+        <img src="assets/images/pattern-circle.svg" />
+      </div>
+
+      <div id="two">
+        <img src="assets/images/pattern-squiggly-line-top.svg" />
+      </div>
+
+      <div id="three">
+        <img src="assets/images/pattern-circle.svg" />
+      </div>
+
+      <div id="four">
+        <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" />
+      </div>
+    </div>
+    <!-- 
+  <!-- Form starts -->
+
+    <!-- Your Journey to Coding Conf 2025 Starts Here!
+
+  Secure your spot at next year's biggest coding conference.
+
+  Upload Avatar
+  Drag and drop or click to upload
+  Upload your photo (JPG or PNG, max size: 500KB). -->
+    <!-- 
+  Full Name
+
+  Email Address
+  example@email.com
+
+  GitHub Username
+  @yourusername
+
+  Generate My Ticket
+
+  <!-- Form ends -->
+
+    <!-- Generated tickets starts -->
+
+    <!-- Congrats, Full Name! Your ticket is ready.
+
+  We've emailed your ticket to Email Address and will send updates in the run up to the event. -->
+
+    <!-- Coding Conf
+  Jan 31, 2025 / Austin, TX -->
+    <!-- 
+  Generated tickets ends -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
