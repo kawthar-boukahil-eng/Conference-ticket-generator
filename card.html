@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <link
       rel="icon"
@@ -13,22 +16,44 @@
     />
     <link rel="stylesheet" href="style.css" />
     <title>Card generated</title>
-</head>
-<body>
+  </head>
+  <body id="ticket-page">
     <div id="hero">
       <img id="lines" src="assets/images/pattern-lines.svg" />
       <div id="logo">
         <img src="assets/images/logo-full.svg" />
       </div>
       <div id="title">
-        <h1 id="namegen">Congrats, <span id="fullname">Name</span> !<br> Your ticket is ready.</h1>
-        <p id="p">  We've emailed your ticket to Email Address and will send updates in the run up to the event.</p>
+        <h1 id="namegen">
+          Congrats, <span id="fullname"></span> !<br />
+          Your ticket is ready.
+        </h1>
+        <p id="p">
+          We've emailed your ticket to Email Address and will send updates in
+          the run up to the event.
+        </p>
       </div>
       <div id="ticket">
-        <img src="assets/images/pattern-ticket.svg">
+        <img src="assets/images/pattern-ticket.svg" />
+        <div id="content">
+          <div id="up">
+            <img id="logocard" src="assets/images/logo-full.svg" />
+            <p id="date">Jan 31, 2025 / Austin, TX</p>
+          </div>
+          <div id="down">
+            <img id="avatarcard" src="assets/images/image-avatar.jpg">
+            <div id="informations">
+              <div id="nm">
+              <h1>Jonatan Kristof</h1>
+              </div>
+              <div id="git">
+              <img src="assets/images/icon-github.svg">
+                <h3>@Jonatankristof0101</h3>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      
-
 
       <div id="one">
         <img src="assets/images/pattern-circle.svg" />
@@ -46,5 +71,7 @@
         <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" />
       </div>
     </div>
-</body>
+    <script src="script.js"></script>
+
+  </body>
 </html>
